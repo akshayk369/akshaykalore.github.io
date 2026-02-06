@@ -2,145 +2,113 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <title>Akshay Kalore | Backend Developer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[Your Name] - Professional Profile</title>
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7fa;
-            color: #333;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #007bff;
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
-        header img {
-            border-radius: 50%;
-            width: 150px;
-            height: 150px;
-            object-fit: cover;
-            margin-bottom: 20px;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        section {
-            margin-bottom: 40px;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        h2 {
-            color: #007bff;
-            border-bottom: 2px solid #007bff;
-            padding-bottom: 10px;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        ul li {
-            background: #f9f9f9;
-            margin: 5px 0;
-            padding: 10px;
-            border-radius: 4px;
-        }
-        .skill-bar {
-            background: #e9ecef;
-            border-radius: 4px;
-            height: 10px;
-            margin: 5px 0;
-        }
-        .skill-fill {
-            background: #007bff;
-            height: 100%;
-            border-radius: 4px;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #007bff;
-            color: white;
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
 </head>
 <body>
-<header>
-    <img src="[Your Photo URL, e.g., https://example.com/photo.jpg]" alt="Your Photo">
+
+<header class="header">
     <h1>Akshay Kalore</h1>
-    <p>Software Engineer</p>
+    <p>Backend Developer | Java • Spring Boot • Microservices</p>
 </header>
 
-<div class="container">
-    <section id="introduction">
-        <h2>About Me</h2>
-        <p>[Brief introduction about yourself, e.g., I am a dedicated professional with over 5 years of experience in web development. I specialize in creating user-friendly applications and enjoy collaborating on innovative projects.]</p>
+<nav class="nav">
+    <button onclick="showSection('profile')">Profile</button>
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('experience')">Experience</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('education')">Education</button>
+    <button onclick="showSection('certifications')">Certifications</button>
+</nav>
+
+<main class="container">
+
+    <section id="profile" class="content-section active">
+        <h2>Profile</h2>
+        <p>
+            Highly skilled Java Backend Developer with nearly 4 years of hands-on experience
+            in designing, developing, and optimizing high-performance backend systems using
+            Core Java, Spring Boot, Microservices, Hibernate/JPA, Kafka, and AWS.
+            Strong expertise in Camunda 7 & 8, BPMN/DMN, and event-driven architectures.
+        </p>
+        <p class="contact">
+            📍 Pune, Maharashtra<br>
+            📧 akshay.r.kalore@gmail.com<br>
+            🔗 <a href="https://www.linkedin.com/in/akshay-kalore/" target="_blank">LinkedIn</a>
+        </p>
     </section>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>
-                <strong>Programming Languages:</strong> JavaScript, Python, HTML/CSS
-                <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
-            </li>
-            <li>
-                <strong>Frameworks:</strong> React, Node.js, Django
-                <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
-            </li>
-            <li>
-                <strong>Tools:</strong> Git, Docker, AWS
-                <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div>
-            </li>
-            <!-- Add more skills with bars as needed -->
-        </ul>
+    <section id="skills" class="content-section">
+        <h2>Key Skills</h2>
+        <div class="skills">
+            <span>Java</span><span>Spring Boot</span><span>Microservices</span>
+            <span>Hibernate / JPA</span><span>REST APIs</span>
+            <span>Camunda 7 & 8</span><span>BPMN / DMN</span>
+            <span>Apache Kafka</span><span>AWS</span>
+            <span>Kubernetes</span><span>PostgreSQL</span>
+            <span>Oracle SQL</span><span>Jenkins</span><span>Git</span><span>Linux</span>
+        </div>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="content-section">
         <h2>Experience</h2>
+
+        <h3>Associate – Cognizant (May 2025 – Present)</h3>
         <ul>
-            <li>
-                <strong>Job Title, Company Name</strong> (Start Date - End Date)<br>
-                [Description of responsibilities and achievements, e.g., Led a team of developers to build scalable web apps, improving performance by 30%.]
-            </li>
-            <li>
-                <strong>Another Job Title, Company Name</strong> (Start Date - End Date)<br>
-                [Description, e.g., Developed backend APIs using Node.js, handling 10k+ requests daily.]
-            </li>
-            <!-- Add more experience items -->
+            <li>Developed high-volume backend applications using Java, Spring Boot, and J2EE.</li>
+            <li>Implemented Kafka-based event-driven architecture to reduce latency.</li>
+            <li>Built scalable microservices with PostgreSQL and Hibernate/JPA.</li>
+            <li>Orchestrated workflows using Camunda 8 (BPMN & DMN).</li>
+            <li>Ensured code quality using JUnit and Jenkins CI/CD pipelines.</li>
+        </ul>
+
+        <h3>Senior Systems Engineer – Infosys (Feb 2022 – May 2025)</h3>
+        <ul>
+            <li>Migrated monolithic systems to microservices architecture.</li>
+            <li>Developed RESTful and SOAP services for enterprise systems.</li>
+            <li>Handled Kafka consumers/producers and performance tuning.</li>
+            <li>Automated business workflows using Camunda 7.</li>
+            <li>Performed RCA and optimized large-scale data processing.</li>
         </ul>
     </section>
 
-    <section id="education">
+    <section id="projects" class="content-section">
+        <h2>Project Highlights</h2>
+        <ul>
+            <li>Designed Java microservices for telecom workflows, reducing response time by 30%.</li>
+            <li>Integrated Kafka for high-throughput transactional processing.</li>
+            <li>Built secure, scalable APIs consumed by multiple platforms.</li>
+            <li>Implemented Redis caching to reduce DB load.</li>
+            <li>Developed reusable Spring Boot modules for authentication and logging.</li>
+        </ul>
+    </section>
+
+    <section id="education" class="content-section">
         <h2>Education</h2>
         <ul>
-            <li>
-                <strong>Degree, Field of Study</strong>, University Name (Graduation Year)<br>
-                [Relevant details, e.g., GPA: 3.8/4.0. Relevant coursework: Data Structures, Algorithms.]
-            </li>
-            <!-- Add more education items -->
+            <li>MBA – International Business Management (2023–2025), DY Patil Vidyapeeth, Pune</li>
+            <li>B.E. Mechanical Engineering (2018–2021), SSGMCE, Shegaon</li>
+            <li>Diploma in Mechanical Engineering (2015–2018), STC, Khamgaon</li>
         </ul>
     </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:[your.email@example.com]">[your.email@example.com]</a></p>
-        <p>LinkedIn: <a href="[Your LinkedIn URL]" target="_blank">[Your LinkedIn Profile]</a></p>
-        <p>Phone: [Your Phone Number]</p>
-        <!-- Add more contact info like GitHub or portfolio -->
+    <section id="certifications" class="content-section">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Camunda Knowledge – Low Code Developer</li>
+            <li>Camunda Knowledge – BPMN</li>
+            <li>Camunda Knowledge – DMN</li>
+            <li>Microsoft Azure Fundamentals (AZ-900)</li>
+        </ul>
     </section>
-</div>
 
-<footer>
-    <p>&copy; 2023 [Your Name]. All rights reserved.</p>
+</main>
+
+<footer class="footer">
+    © 2026 Akshay Kalore · Backend Developer
 </footer>
+
 </body>
 </html>

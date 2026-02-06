@@ -1,8 +1,7 @@
-// Example: smooth scroll (future-ready)
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href'))
-            .scrollIntoView({ behavior: 'smooth' });
-    });
-});
+function showSection(sectionId) {
+    document.querySelectorAll('.content-section')
+        .forEach(section => section.classList.remove('active'));
+
+    document.getElementById(sectionId)
+        .classList.add('active');
+}
